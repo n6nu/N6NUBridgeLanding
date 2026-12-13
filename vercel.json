@@ -4,72 +4,72 @@
   "redirects": [
     {
       "source": "/beta/ws-3.3.0.261129a-win64.exe",
-      "destination": "/beta/ws-3.3.0.261210a-win64.exe",
+      "destination": "/beta/ws-3.3.0.261213c-win64.exe",
       "permanent": false
     },
     {
       "source": "/beta/ws-3.3.0.261128a-win64.exe",
-      "destination": "/beta/ws-3.3.0.261210a-win64.exe",
+      "destination": "/beta/ws-3.3.0.261213c-win64.exe",
       "permanent": false
     },
     {
       "source": "/beta/ws-3.3.0.261126d-win64.exe",
-      "destination": "/beta/ws-3.3.0.261210a-win64.exe",
+      "destination": "/beta/ws-3.3.0.261213c-win64.exe",
       "permanent": false
     },
     {
       "source": "/beta/ws-3.3.0.261126c-win64.exe",
-      "destination": "/beta/ws-3.3.0.261210a-win64.exe",
+      "destination": "/beta/ws-3.3.0.261213c-win64.exe",
       "permanent": false
     },
     {
       "source": "/beta/ws-3.3.0.261126a-win64.exe",
-      "destination": "/beta/ws-3.3.0.261210a-win64.exe",
+      "destination": "/beta/ws-3.3.0.261213c-win64.exe",
       "permanent": false
     },
     {
       "source": "/beta/ws-3.3.0.261125a-win64.exe",
-      "destination": "/beta/ws-3.3.0.261210a-win64.exe",
+      "destination": "/beta/ws-3.3.0.261213c-win64.exe",
       "permanent": false
     },
     {
       "source": "/beta/ws-3.3.0.261124b-win64.exe",
-      "destination": "/beta/ws-3.3.0.261210a-win64.exe",
+      "destination": "/beta/ws-3.3.0.261213c-win64.exe",
       "permanent": false
     },
     {
       "source": "/beta/ws-3.3.0.261124a-win64.exe",
-      "destination": "/beta/ws-3.3.0.261210a-win64.exe",
+      "destination": "/beta/ws-3.3.0.261213c-win64.exe",
       "permanent": false
     },
     {
       "source": "/beta/ws-3.3.0.261123d-win64.exe",
-      "destination": "/beta/ws-3.3.0.261210a-win64.exe",
+      "destination": "/beta/ws-3.3.0.261213c-win64.exe",
       "permanent": false
     },
     {
       "source": "/beta/ws-3.3.0.261123c-win64.exe",
-      "destination": "/beta/ws-3.3.0.261210a-win64.exe",
+      "destination": "/beta/ws-3.3.0.261213c-win64.exe",
       "permanent": false
     },
     {
       "source": "/beta/ws-3.3.0.261123b-win64.exe",
-      "destination": "/beta/ws-3.3.0.261210a-win64.exe",
+      "destination": "/beta/ws-3.3.0.261213c-win64.exe",
       "permanent": false
     },
     {
       "source": "/beta/ws-3.3.0.261123a-win64.exe",
-      "destination": "/beta/ws-3.3.0.261210a-win64.exe",
+      "destination": "/beta/ws-3.3.0.261213c-win64.exe",
       "permanent": false
     },
     {
       "source": "/beta/ws-3.3.0.261122a-win64.exe",
-      "destination": "/beta/ws-3.3.0.261210a-win64.exe",
+      "destination": "/beta/ws-3.3.0.261213c-win64.exe",
       "permanent": false
     },
     {
       "source": "/beta/ws-3.3.0.261119d-win64.exe",
-      "destination": "/beta/ws-3.3.0.261210a-win64.exe",
+      "destination": "/beta/ws-3.3.0.261213c-win64.exe",
       "permanent": false
     },
     {
@@ -134,27 +134,27 @@
     },
     {
       "source": "/beta/ws-3.3.0.261119c-win64.exe",
-      "destination": "/beta/ws-3.3.0.261210a-win64.exe",
+      "destination": "/beta/ws-3.3.0.261213c-win64.exe",
       "permanent": false
     },
     {
       "source": "/beta/ws-3.3.0.261119b-win64.exe",
-      "destination": "/beta/ws-3.3.0.261210a-win64.exe",
+      "destination": "/beta/ws-3.3.0.261213c-win64.exe",
       "permanent": false
     },
     {
       "source": "/beta/ws-3.3.0.261119a-win64.exe",
-      "destination": "/beta/ws-3.3.0.261210a-win64.exe",
+      "destination": "/beta/ws-3.3.0.261213c-win64.exe",
       "permanent": false
     },
     {
       "source": "/beta/ws-3.3.0.261118a-win64.exe",
-      "destination": "/beta/ws-3.3.0.261210a-win64.exe",
+      "destination": "/beta/ws-3.3.0.261213c-win64.exe",
       "permanent": false
     },
     {
       "source": "/beta/ws-3.3.0.261115j-win64.exe",
-      "destination": "/beta/ws-3.3.0.261210a-win64.exe",
+      "destination": "/beta/ws-3.3.0.261213c-win64.exe",
       "permanent": false
     },
     {
@@ -179,22 +179,22 @@
     },
     {
       "source": "/beta/ws-3.3.0.261108e-win64.exe",
-      "destination": "/beta/ws-3.3.0.261210a-win64.exe",
+      "destination": "/beta/ws-3.3.0.261213c-win64.exe",
       "permanent": false
     },
     {
       "source": "/beta/ws-3.3.0.261108hv4-win64.exe",
-      "destination": "/beta/ws-3.3.0.261210a-win64.exe",
+      "destination": "/beta/ws-3.3.0.261213c-win64.exe",
       "permanent": false
     },
     {
       "source": "/beta/ws-3.3.0.261108d-win64.exe",
-      "destination": "/beta/ws-3.3.0.261210a-win64.exe",
+      "destination": "/beta/ws-3.3.0.261213c-win64.exe",
       "permanent": false
     },
     {
       "source": "/beta/ws-3.3.0.261108hv3-win64.exe",
-      "destination": "/beta/ws-3.3.0.261210a-win64.exe",
+      "destination": "/beta/ws-3.3.0.261213c-win64.exe",
       "permanent": false
     },
     {
@@ -214,12 +214,12 @@
     },
     {
       "source": "/beta/ws-3.3.0.261107hv2-win64.exe",
-      "destination": "/beta/ws-3.3.0.261210a-win64.exe",
+      "destination": "/beta/ws-3.3.0.261213c-win64.exe",
       "permanent": false
     },
     {
       "source": "/beta/ws-3.3.0.261107hv-win64.exe",
-      "destination": "/beta/ws-3.3.0.261210a-win64.exe",
+      "destination": "/beta/ws-3.3.0.261213c-win64.exe",
       "permanent": false
     },
     {
@@ -305,6 +305,11 @@
     {
       "source": "/beta/rtlsdr-rx-bridge_3.1.3_amd64.deb",
       "destination": "/beta/rtlsdr-rx-bridge_3.1.3-2_amd64.deb",
+      "permanent": false
+    },
+    {
+      "source": "/beta/ws-3.3.0.261210a-win64.exe",
+      "destination": "/beta/ws-3.3.0.261213c-win64.exe",
       "permanent": false
     },
     {
