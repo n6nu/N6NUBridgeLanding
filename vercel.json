@@ -3,13 +3,18 @@
   "trailingSlash": false,
   "redirects": [
     {
+      "source": "/beta/ws-3.3.0.261229c-win64.exe",
+      "destination": "/beta/ws-3.3.0.261229d-win64.exe",
+      "permanent": false
+    },
+    {
       "source": "/beta/ws-3.3.0.261229b-win64.exe",
-      "destination": "/beta/ws-3.3.0.261229c-win64.exe",
+      "destination": "/beta/ws-3.3.0.261229d-win64.exe",
       "permanent": false
     },
     {
       "source": "/beta/ws-3.3.0.261229a-win64.exe",
-      "destination": "/beta/ws-3.3.0.261229c-win64.exe",
+      "destination": "/beta/ws-3.3.0.261229d-win64.exe",
       "permanent": false
     },
     {
