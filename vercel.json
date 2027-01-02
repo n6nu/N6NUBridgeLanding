@@ -168,6 +168,11 @@
       "permanent": false
     },
     {
+      "source": "/beta/pluto-wsjtx-bridge_3.1.9_amd64.deb",
+      "destination": "https://github.com/n6nu/N6NUBridgeLanding/releases/download/bridges-v3/pluto-wsjtx-bridge_3.1.9_amd64.deb",
+      "permanent": false
+    },
+    {
       "source": "/beta/pluto-wsjtx-bridge-3.1.9-setup.exe",
       "destination": "https://github.com/n6nu/N6NUBridgeLanding/releases/download/bridges-v3/pluto-wsjtx-bridge-3.1.9-setup.exe",
       "permanent": false
