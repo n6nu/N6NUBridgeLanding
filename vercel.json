@@ -183,6 +183,11 @@
       "permanent": false
     },
     {
+      "source": "/beta/pluto-rx-bridge-3.1.9-setup.exe",
+      "destination": "https://github.com/n6nu/N6NUBridgeLanding/releases/download/bridges-v3/pluto-rx-bridge-3.1.9-setup.exe",
+      "permanent": false
+    },
+    {
       "source": "/beta/pluto-rx-bridge-3.1.8-setup.exe",
       "destination": "https://github.com/n6nu/N6NUBridgeLanding/releases/download/bridges-v3/pluto-rx-bridge-3.1.8-setup.exe",
       "permanent": false
